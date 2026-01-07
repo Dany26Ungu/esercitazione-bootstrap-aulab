@@ -1,0 +1,85 @@
+:root{
+  --yellow: #ffeb3b;
+  --black: #000000;
+  --acc: #781073;
+}
+.header-bg{
+ background-image: url(./media/bg-1.jpg);
+}
+
+.button-style {
+  background-color: var(--yellow);
+  font-weight: bold;
+  border-radius: 50vh;
+}
+.button-style:hover {
+  background-color: var(--acc);
+  color: white;
+  
+}
+.head-style {
+  background-image: url(./media/bg-1.jpg);
+  background-size: cover;
+}
+.bi-calendar2-week {
+  color: var(--yellow);
+  font-size: 365%;
+  
+}
+.content-section-2 {
+background-color: hsl(257, 93%, 5%);
+
+}
+.icon{
+ font-size: 50px;
+ margin-right: 20px;
+ background-color: var(--yellow);
+  padding: 10px 20px;
+  border-radius: 50%;
+}
+.section-3{
+  min-height: 60vh;
+  background-image: url(./media/bg-2.jpg );
+  background-size: cover;
+  background-position: center;
+}
+.col-custom{
+  background-color: hwb(268 0% 66% / 0.815);
+  padding: 30px;
+  border-radius: 10px;
+  top: 50px;
+}
+input{
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 5px;
+}
+.button-style-2{
+  background-color: var(--yellow);
+  color: var(--acc);
+  font-weight: bold;
+  border-radius: 50vh;
+  align-items: center;
+  margin-left: 10vh;
+}
+.button-style-2:hover{
+  background-color: var(--acc);
+  color: var(--yellow);
+}
+.form-style{
+  background-color: transparent;
+  border: none;
+  border-bottom: 3px solid var(--acc);
+}
+.section-4{
+  background-color:hsl(257, 93%, 5%);
+}
+.section-5{
+  background-image: url(./media/bg-3.jpg);
+  background-size: cover;
+}
+.title-custom-2{
+  color: var(--yellow);
+}
